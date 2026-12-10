@@ -4,9 +4,6 @@
   "name": "namuhejo",
   "compatibility_date": "2026-12-07",
   "compatibility_flags": ["nodejs_compat", "global_fetch_strictly_public"],
-  "build": {
-    "command": "npx opennextjs-cloudflare build --skipNextBuild"
-  },
   "assets": {
     "directory": ".open-next/assets",
     "binding": "ASSETS"
