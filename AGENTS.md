@@ -28,7 +28,7 @@ Bagian ini adalah panduan operasional utama (*entry point*) bagi AI coding agent
 - **Tagline:** *"Unleashed New Memorable Adventure With Your Beloved One at Namu Hejo."*
 - **Lokasi:** Pulosari, Kec. Pangalengan, Kabupaten Bandung, Jawa Barat 40378
 - **Target Audiens:** Keluarga (*family staycation*), komunitas (*adventure/gathering*), dan perusahaan (*corporate outing / team building*).
-- **Materi Sumber Utama:** [compro NH.pdf](compro%20NH.pdf)
+- **Materi Sumber Utama:** [compro NH.pdf](docs/file/compro%20NH.pdf)
 
 ---
 
@@ -43,14 +43,14 @@ Sebelum mengubah kode, desain, atau konten, baca dan patuhi urutan SOT berikut:
 5. [docs/API-SPEC.md](docs/API-SPEC.md) — Skema data katalog layanan, kontrak deep-link WhatsApp, dan spesifikasi endpoint inquiry/ketersediaan.
 6. [docs/IMPLEMENTATION-PLAN.md](docs/IMPLEMENTATION-PLAN.md) — Tahapan eksekusi, daftar tugas, dan checklist verifikasi.
 
-Jika ada konflik antara asumsi umum dan isi SOT atau [compro NH.pdf](compro%20NH.pdf), **SOT dan data terverifikasi di PDF selalu menang**.
+Jika ada konflik antara asumsi umum dan isi SOT atau [compro NH.pdf](docs/file/compro%20NH.pdf), **SOT dan data terverifikasi di PDF selalu menang**.
 
 ---
 
 ## 3. Aturan Konten & Integritas Data (Wajib)
 
 1. **Jangan Mengarang Harga, Promo, atau Testimoni Palsu:**
-   - [compro NH.pdf](compro%20NH.pdf) tidak mencantumkan harga paket maupun teks testimoni tertulis.
+   - [compro NH.pdf](docs/file/compro%20NH.pdf) tidak mencantumkan harga paket maupun teks testimoni tertulis.
    - Jangan menulis nominal rupiah, diskon, jumlah ulasan fiktif, atau kutipan tamu rekayasa. Gunakan CTA *"Tanya Ketersediaan & Penawaran"* / *"Konsultasi Paket via WhatsApp"* sampai data harga resmi diberikan oleh pemilik bisnis.
 2. **Kontak Resmi Terverifikasi:**
    - **WhatsApp:** `6287817342068` (`https://wa.me/6287817342068`)

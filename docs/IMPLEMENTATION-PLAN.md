@@ -10,7 +10,7 @@ Dokumen ini menjadi rencana kerja bertahap untuk membangun landing page **Namu H
 - **Framework Frontend:** Next.js (App Router), React, TypeScript.
 - **Styling & Ikon:** Tailwind CSS + `lucide-react` (SVG konsisten, tanpa emoji ikon).
 - **Font Loading:** `next/font/google` (`Playfair_Display` + `Inter`).
-- **Strategi Data:** *API-First with Static Fallback* — seluruh section membaca tipe data `LandingDataResponse` dari `src/lib/api-client.ts`. Saat `API_BASE_URL` belum diisi, aplikasi otomatis memakai `src/data/namuhejo-fallback.ts` yang bersumber 100% dari [compro NH.pdf](../compro%20NH.pdf).
+- **Strategi Data:** *API-First with Static Fallback* — seluruh section membaca tipe data `LandingDataResponse` dari `src/lib/api-client.ts`. Saat `API_BASE_URL` belum diisi, aplikasi otomatis memakai `src/data/namuhejo-fallback.ts` yang bersumber 100% dari [compro NH.pdf](file/compro%20NH.pdf).
 - **Integrasi CMS Masa Depan:** Cukup menyalakan backend REST API sesuai [API-SPEC.md](API-SPEC.md) dan mengisi `.env` (`API_BASE_URL` & `NEXT_PUBLIC_API_BASE_URL`).
 
 ---
@@ -64,9 +64,9 @@ namuhejo/
 
 ### Phase 0 — Inisialisasi Proyek Next.js & Ekstraksi Aset
 - **Tugas:**
-  1. Inisialisasi proyek Next.js (`App Router`, `TypeScript`, `Tailwind CSS`, `ESLint`) di `C:\laragon\www\namuhejo` tanpa menimpa `AGENTS.md`, `docs/`, dan `compro NH.pdf`.
+  1. Inisialisasi proyek Next.js (`App Router`, `TypeScript`, `Tailwind CSS`, `ESLint`) di `C:\laragon\www\namuhejo` tanpa menimpa `AGENTS.md`, `docs/` (termasuk `docs/file/compro NH.pdf`).
   2. Instal paket `lucide-react`.
-  3. Ekstrak gambar dari [compro NH.pdf](../compro%20NH.pdf) (atau terima aset foto asli dari pemilik), konversi ke format `.webp` teroptimasi, dan simpan rapi di `public/images/...`.
+  3. Ekstrak gambar dari [compro NH.pdf](file/compro%20NH.pdf) (atau terima aset foto asli dari pemilik), konversi ke format `.webp` teroptimasi, dan simpan rapi di `public/images/...`.
   4. Konfigurasi `next.config.ts` (`images.remotePatterns` siap untuk domain CMS/CDN nantinya).
 - **Acceptance Criteria:** `npm run dev` berjalan normal; seluruh gambar tersedia dengan dimensi jelas; tidak ada placeholder gambar rusak.
 
@@ -80,7 +80,7 @@ namuhejo/
 ### Phase 2 — Tipe Data, Kontrak API & Fallback Data Layer
 - **Tugas:**
   1. Buat `src/types/landing.ts` sesuai kontrak [API-SPEC.md](API-SPEC.md).
-  2. Isi `src/data/namuhejo-fallback.ts` dengan seluruh konten terverifikasi dari [compro NH.pdf](../compro%20NH.pdf) (termasuk perbaikan ejaan *Live Music*).
+  2. Isi `src/data/namuhejo-fallback.ts` dengan seluruh konten terverifikasi dari [compro NH.pdf](file/compro%20NH.pdf) (termasuk perbaikan ejaan *Live Music*).
   3. Implementasikan `src/lib/api-client.ts` (`getLandingData()` dengan timeout 3 detik + fallback aman, serta `submitInquiry()`) dan `src/lib/whatsapp.ts`.
 - **Acceptance Criteria:** Unit test atau verifikasi manual memastikan `buildWhatsAppUrl()` menghasilkan pesan rapi dan `getLandingData()` tetap mengembalikan data lengkap saat `API_BASE_URL` kosong/gagal.
 

@@ -83,7 +83,7 @@ Diadaptasi dari suasana pagi berkabus Pangalengan (hijau lumut *muted*, batu sun
 - Ikon yang menyertai teks wajib memiliki `aria-hidden="true"`; tombol ikon saja (mis. menu hamburger atau tombol tutup modal) wajib memiliki `aria-label` yang jelas.
 
 ### 3.2 Fotografi & Aset Visual
-- Gunakan foto nyata Namu Hejo dari [compro NH.pdf](../compro%20NH.pdf) atau aset resmi beresolusi tinggi.
+- Gunakan foto nyata Namu Hejo dari [compro NH.pdf](file/compro%20NH.pdf) atau aset resmi beresolusi tinggi.
 - Format produksi: **WebP** (atau **AVIF** dengan fallback WebP), wajib menyertakan atribut `width` dan `height` atau rasio aspek CSS (`aspect-[16/10]`, `aspect-[4/3]`, `aspect-square`) untuk mencegah *Cumulative Layout Shift (CLS)*.
 - **Larangan:** jangan memotong wajah tamu/peserta pada foto aktivitas (gunakan `object-cover object-center` atau `object-top` untuk foto grup seperti Rafting, ATV, Paintball, Bubble Party, Team Building).
 

@@ -2,15 +2,15 @@
 ## Namu Hejo Glamping Riverside — Landing Page
 
 - **Versi:** 1.0
-- **Status:** Draft SOT (Baseline dari [compro NH.pdf](../compro%20NH.pdf))
+- **Status:** Draft SOT (Baseline dari [compro NH.pdf](file/compro%20NH.pdf))
 - **Terakhir Diperbarui:** 2026-12-09
-- **Sumber Konten Primer:** [compro NH.pdf](../compro%20NH.pdf)
+- **Sumber Konten Primer:** [compro NH.pdf](file/compro%20NH.pdf)
 
 ---
 
 ## 1. Latar Belakang & Ringkasan Produk
 
-**Namu Hejo Glamping Riverside** adalah destinasi glamping premium tepi sungai di kawasan Pangalengan, Kabupaten Bandung, Jawa Barat. Saat ini informasi profil perusahaan dan layanan masih tersaji dalam dokumen PDF ([compro NH.pdf](../compro%20NH.pdf)) dan halaman web eksisting (`https://page.namuhejo.id/`).
+**Namu Hejo Glamping Riverside** adalah destinasi glamping premium tepi sungai di kawasan Pangalengan, Kabupaten Bandung, Jawa Barat. Saat ini informasi profil perusahaan dan layanan masih tersaji dalam dokumen PDF ([compro NH.pdf](file/compro%20NH.pdf)) dan halaman web eksisting (`https://page.namuhejo.id/`).
 
 Landing page ini dibangun untuk mengubah materi company profile menjadi pengalaman web modern yang cepat, visual-first, mudah dipindai di perangkat mobile maupun desktop, dan mampu mengonversi pengunjung menjadi prospek reservasi (*booking inquiry*) melalui WhatsApp maupun formulir permintaan penawaran.
 
@@ -150,5 +150,5 @@ Penyajian dalam struktur **Bento Grid** interaktif dengan filter kategori atau t
 1. **Arsitektur Sistem (Ditetapkan):**
    - **Frontend:** **Next.js (App Router) + TypeScript + Tailwind CSS** yang *decoupled* (menggunakan data adapter sesuai [API-SPEC.md](API-SPEC.md)).
    - **Backend CMS (Tahap Berikutnya):** **REST API terpisah + Dashboard CMS** yang dapat disambungkan lewat `API_BASE_URL` / `NEXT_PUBLIC_API_BASE_URL` tanpa merombak komponen UI frontend.
-2. **Aset Foto Resolusi Tinggi:** Foto-foto dari [compro NH.pdf](../compro%20NH.pdf) dapat diekstrak sebagai baseline, namun foto asli beresolusi tinggi dari tim marketing sangat disarankan untuk hasil terbaik di layar Retina.
+2. **Aset Foto Resolusi Tinggi:** Foto-foto dari [compro NH.pdf](file/compro%20NH.pdf) dapat diekstrak sebagai baseline, namun foto asli beresolusi tinggi dari tim marketing sangat disarankan untuk hasil terbaik di layar Retina.
 3. **Koordinat Google Maps & Harga Paket:** Perlu konfirmasi dari pihak Namu Hejo apakah ingin menampilkan rentang harga indikatif atau tetap *by inquiry* (nantinya dapat dikelola dinamis dari CMS).

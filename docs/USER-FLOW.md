@@ -101,7 +101,7 @@ flowchart TD
 
 | Kondisi | Perilaku yang Diharapkan |
 |---|---|
-| **Backend REST API CMS belum aktif / offline / timeout** | Frontend Next.js otomatis menggunakan data statis fallback (`src/data/fallback-content.ts`) yang bersumber dari [compro NH.pdf](../compro%20NH.pdf) tanpa menampilkan error teknis ke pengunjung. |
+| **Backend REST API CMS belum aktif / offline / timeout** | Frontend Next.js otomatis menggunakan data statis fallback (`src/data/fallback-content.ts`) yang bersumber dari [compro NH.pdf](file/compro%20NH.pdf) tanpa menampilkan error teknis ke pengunjung. |
 | **Submit `POST /api/v1/inquiries` gagal (5xx / network error)** | Tampilkan pesan ramah beserta tombol **"Lanjutkan Langsung via WhatsApp"** yang membawa seluruh isian form pengguna ke URL `wa.me/6287817342068` agar tidak ada prospek yang hilang. |
 | **Input form tidak valid (422 / client validation)** | Tampilkan pesan error tepat di bawah field terkait dengan `aria-describedby` dan pindahkan fokus ke field error pertama. |
 | **Pengguna mengaktifkan `prefers-reduced-motion`** | Nonaktifkan animasi scroll-reveal, transisi zoom, dan auto-rotate galeri. |
