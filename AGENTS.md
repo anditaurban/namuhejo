@@ -91,7 +91,7 @@ Proyek ini menggunakan kombinasi terukur dari 4 gaya UI. **Jangan mencampur pera
 - **Frontend (Ditetapkan):** **Next.js 16 (App Router) + TypeScript + Tailwind CSS + Lucide React**.
 - **Backend (Tahap Lanjutan):** **REST API terpisah + Dashboard CMS** (untuk v1, frontend berjalan penuh menggunakan adapter API dengan *local fallback data* sesuai [docs/API-SPEC.md](docs/API-SPEC.md)).
 - **Standar Wajib Next.js 16:**
-  - Gunakan **App Router** (`src/app/page.tsx`, `src/app/layout.tsx`) dan lakukan *data fetching* awal di **Server Components** (gunakan `export const revalidate = 300` + `fetch(..., { next: { revalidate: 300 } })`; hindari `cacheComponents` / `"use cache"` selama target deploy memakai OpenNext Cloudflare Workers).
+  - Gunakan **App Router** (`src/app/page.tsx`, `src/app/layout.tsx`) dengan *static export* (`output: "export"` + `images: { unoptimized: true }`) untuk deploy ke **Cloudflare Workers Static Assets** (`./out` via `wrangler.jsonc`); `BookingBuilder` tetap berkomunikasi langsung ke REST API CMS dari browser.
   - Gunakan `next/image` (`<Image>`) untuk semua foto dan logo dengan `width`/`height` eksplisit; pasang `priority` **hanya** pada gambar hero (LCP).
   - Gunakan `next/font/google` untuk memuat `Playfair Display` dan `Inter` tanpa layout shift.
 

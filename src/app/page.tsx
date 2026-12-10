@@ -7,8 +7,6 @@ import { MobileStickyCta } from "@/components/MobileStickyCta";
 import { Navbar } from "@/components/Navbar";
 import { getLandingData } from "@/lib/landing-service";
 
-export const revalidate = 300;
-
 export default async function HomePage() {
   const { data } = await getLandingData();
 

@@ -4,11 +4,9 @@
   "private": true,
   "scripts": {
     "dev": "next dev",
-    "build": "next build && opennextjs-cloudflare build --skipNextBuild",
-    "build:next": "next build",
-    "preview": "npm run build && opennextjs-cloudflare preview",
-    "deploy": "npm run build && wrangler deploy",
-    "start": "next start",
+    "build": "next build",
+    "start": "npx wrangler dev",
+    "deploy": "npm run build && npx wrangler deploy",
     "lint": "eslint"
   },
   "dependencies": {
@@ -18,7 +16,6 @@
     "react-dom": "19.3.1"
   },
   "devDependencies": {
-    "@opennextjs/cloudflare": "^1.20.20",
     "@tailwindcss/turbopack": "4.3.3",
     "@types/node": "^20",
     "@types/react": "^19",

@@ -28,7 +28,6 @@ export async function getLandingData(): Promise<LandingDataResponse> {
     const base = SERVER_API_BASE_URL.replace(/\/$/, "");
     const res = await fetch(`${base}/api/v1/landing`, {
       signal: controller.signal,
-      next: { revalidate: 300 },
       headers: {
         Accept: "application/json",
       },
