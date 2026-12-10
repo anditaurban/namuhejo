@@ -1,4 +1,3 @@
-import { cacheLife } from "next/cache";
 import { FALLBACK_LANDING_DATA } from "@/data/namuhejo-fallback";
 import type { LandingDataResponse } from "@/types/landing";
 
@@ -10,9 +9,6 @@ const SERVER_API_BASE_URL =
  * dengan fallback otomatis ke data lokal compro NH.pdf saat API belum aktif atau gagal.
  */
 export async function getLandingData(): Promise<LandingDataResponse> {
-  "use cache";
-  cacheLife({ revalidate: 300 });
-
   if (!SERVER_API_BASE_URL) {
     return {
       success: true,
@@ -32,6 +28,7 @@ export async function getLandingData(): Promise<LandingDataResponse> {
     const base = SERVER_API_BASE_URL.replace(/\/$/, "");
     const res = await fetch(`${base}/api/v1/landing`, {
       signal: controller.signal,
+      next: { revalidate: 300 },
       headers: {
         Accept: "application/json",
       },

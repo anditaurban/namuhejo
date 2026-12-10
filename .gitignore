@@ -16,6 +16,7 @@
 # next.js & cloudflare
 /.next/
 /.open-next/
+/.wrangler/
 /out/
 .dev.vars
 
